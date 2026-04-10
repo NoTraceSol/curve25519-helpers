@@ -1,0 +1,24 @@
+{
+  "name": "@notracesol/curve25519-helpers",
+  "version": "0.2.0",
+  "description": "small TS helpers for curve25519 / X25519 / base58 in the browser",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/test/*.test.js",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": ["curve25519", "x25519", "ed25519", "ecdh", "base58", "solana"],
+  "license": "MIT",
+  "repository": {"type": "git", "url": "https://github.com/NoTraceSol/curve25519-helpers.git"},
+  "homepage": "https://github.com/NoTraceSol/curve25519-helpers#readme",
+  "dependencies": {
+    "@noble/curves": "^1.6.0",
+    "@noble/hashes": "^1.5.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
