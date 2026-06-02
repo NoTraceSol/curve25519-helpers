@@ -9,13 +9,13 @@ base58 encode/decode without bringing in `bs58` or `Buffer`).
 ## Install
 
 ```bash
-npm install @notracesol/curve25519-helpers
+npm install @notracesol/stealth-sdk
 ```
 
 ## Usage
 
 ```ts
-import { bs58encode, bs58decode, ecdhSharedSecret } from "@notracesol/curve25519-helpers";
+import { bs58encode, bs58decode, ecdhSharedSecret } from "@notracesol/stealth-sdk";
 
 // base58 — works in browser without Buffer polyfill
 const addr = bs58encode(new Uint8Array(32));
