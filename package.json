@@ -15,7 +15,7 @@
   "repository": {"type": "git", "url": "https://github.com/NoTraceSol/curve25519-helpers.git"},
   "homepage": "https://github.com/NoTraceSol/curve25519-helpers#readme",
   "dependencies": {
-    "@noble/curves": "^1.6.0",
+    "@noble/curves": "^2.2.0",
     "@noble/hashes": "^1.5.0"
   },
   "devDependencies": {
