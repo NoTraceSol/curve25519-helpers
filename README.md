@@ -41,3 +41,9 @@ Pure ESM. No runtime dependencies beyond noble-curves and noble-hashes.
 ## License
 
 MIT
+
+## Tree shaking
+
+The package ships `sideEffects: false` in `package.json` and ESM build,
+so unused helpers are dropped by `esbuild`, `rollup`, `vite`, and `tsup`
+without manual configuration.
